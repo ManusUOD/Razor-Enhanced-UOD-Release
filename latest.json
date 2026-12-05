@@ -1,0 +1,7 @@
+{
+    "version":  202612051723,
+    "name":  "1.0.0.15-5325a381",
+    "file":  "RazorEnhanced-UOS-Mod-202612051723.zip",
+    "sha256":  "94A92A82ECA86DDEE5A97B7E622E76E79C02B4054A064CD5456CCD4792133A84",
+    "notes":  "Skill: il Target resta fisso e Stop at segue i bonus indossati (togli un pezzo: Stop at sale). I bonus degli oggetti si contano anche oltre il cap (100 reali +30 = target 120 -\u003e scende a 90)."
+}
