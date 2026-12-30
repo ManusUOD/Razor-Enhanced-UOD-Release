@@ -1,0 +1,7 @@
+{
+    "version":  202612301206,
+    "name":  "1.0.0.15-0b778a70",
+    "file":  "RazorEnhanced-UOS-Mod-202612301206.zip",
+    "sha256":  "43A80DC04A51BC05D9AF5E548B20C06C6FFF93462230137530ED3B9F3DF64AF4",
+    "notes":  "Dress, weapon switch and autoloot at the server\u0027s fixed pace on UODreams (no more slow waits); carver and bone cutter no longer clash with macro cursors"
+}
